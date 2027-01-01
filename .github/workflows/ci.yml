@@ -37,9 +37,9 @@ jobs:
           persist-credentials: false
 
       - name: Setup uv
-        uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
-      - uses: wntrblm/nox@afa3983bbac3143bab5c8406244327581f76a3d7 # 2026.10.20
+      - uses: wntrblm/nox@b3689f1eb44a10b092bb97edf1ff3c0096d7fd7d # 2026.12.24
         with:
           python-versions: "3.10, 3.11, 3.12, 3.13, 3.14, 3.15"
 
